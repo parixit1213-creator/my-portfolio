@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Parikshit | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Parikshit<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button id="themeBtn">☀️</button>
+    </nav>
+</header>
+
+
+<!-- HOME -->
+
+<section id="home" class="hero">
+
+    <div class="profile-box">
+
+        <div class="profile-ring">
+            <img src="images/profile.jpg" alt="Parikshit">
+        </div>
+
+        <p class="status">● Available for learning</p>
+
+    </div>
+
+
+    <div class="hero-content">
+
+        <p class="hello">WELCOME TO MY WEBSITE 👋</p>
+
+        <h1>Hi, I'm <span>Parikshit</span></h1>
+
+        <h2>
+            I'm a <span id="typing"></span>
+        </h2>
+
+        <p class="intro">
+            I'm learning programming, web development
+            and building cool projects one step at a time.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#projects" class="btn">
+                🚀 My Projects
+            </a>
+
+            <a href="#contact" class="btn second">
+                📩 Contact Me
+            </a>
+
+        </div>
+
+        <div class="socials">
+
+            <a href="https://github.com/" target="_blank">
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card reveal">
+
+        <h3>👨‍💻 Who Am I?</h3>
+
+        <p>
+            Hi! I'm Parikshit, a BCA student interested in
+            programming, technology and web development.
+        </p>
+
+        <p>
+            I'm currently learning C programming, HTML, CSS
+            and JavaScript and working on my own projects.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-box reveal">
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>C Programming</span>
+                <span>70%</span>
+            </div>
+
+            <div class="bar">
+                <div class="progress c"></div>
+            </div>
+        </div>
+
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>HTML</span>
+                <span>80%</span>
+            </div>
+
+            <div class="bar">
+                <div class="progress html"></div>
+            </div>
+        </div>
+
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>CSS</span>
+                <span>70%</span>
+            </div>
+
+            <div class="bar">
+                <div class="progress css"></div>
+            </div>
+        </div>
+
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>JavaScript</span>
+                <span>50%</span>
+            </div>
+
+            <div class="bar">
+                <div class="progress js"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container reveal">
+
+        <div class="project">
+            <div class="project-icon">🧮</div>
+
+            <h3>Calculator</h3>
+
+            <p>
+                A simple calculator project.
+            </p>
+
+            <button>View Project</button>
+        </div>
+
+
+        <div class="project">
+            <div class="project-icon">🌐</div>
+
+            <h3>Personal Website</h3>
+
+            <p>
+                My personal portfolio website.
+            </p>
+
+            <button>Current Project</button>
+        </div>
+
+
+        <div class="project">
+            <div class="project-icon">🚀</div>
+
+            <h3>Coming Soon</h3>
+
+            <p>
+                More projects coming soon.
+            </p>
+
+            <button>Coming Soon</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-box reveal">
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="send">
+                Send Message 🚀
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 Parikshit. Built with ❤️ & code.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
